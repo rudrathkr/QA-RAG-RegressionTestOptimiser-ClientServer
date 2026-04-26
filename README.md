@@ -4,6 +4,10 @@ QA Regression Test Optimizer recommends regression test cases for a new build ch
 
 The React + Vite frontend lets a user enter a change description and select how many test cases to retrieve. The backend receives the request, queries the local vector database, applies scoring logic, and returns a ranked table of recommended regression tests.
 
+<img width="1800" height="1320" alt="image" src="https://github.com/user-attachments/assets/682187a3-ec7d-4eae-a1ef-a86310dbb037" />
+
+
+
 ## Tools Used
 
 | Tool | Purpose | Use |
