@@ -1,0 +1,85 @@
+# Root Python virtual environment created during local setup
+.venv/
+venv/
+env/
+.vscode
+.vscode/
+
+# Python cache/build artifacts anywhere in the project
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python backend: virtual environments and installed packages
+backend/.venv/
+backend/venv/
+backend/env/
+backend/bin/
+backend/include/
+backend/lib/
+backend/lib64/
+backend/pyvenv.cfg
+
+# Python backend: generated runtime files
+backend/chroma_db/
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/**/*$py.class
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.coverage
+backend/htmlcov/
+
+# Python backend: local environment and logs
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/*.log
+backend/logs/
+
+# Frontend: dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/.vite-temp/
+frontend/.eslintcache
+
+# Frontend: local environment and logs
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+frontend/*.log
+frontend/logs/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+frontend/lerna-debug.log*
+
+# Keep frontend source and lock files trackable
+!frontend/package.json
+!frontend/package-lock.json
+!frontend/src/
+!frontend/public/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Local tool artifacts
+.playwright-mcp/
